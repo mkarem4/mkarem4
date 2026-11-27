@@ -5,7 +5,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamed--karem93-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-karem93)
-[![Email](https://img.shields.io/badge/Email-m.karem456%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.karem456@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-m.karem456%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.karem456@gmail.com)
+[![Outlook](https://img.shields.io/badge/Outlook-mohamd.karem%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:mohamd.karem@outlook.com)
 ![Location](https://img.shields.io/badge/Mansoura%2C_Egypt-555?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Profile views](https://komarev.com/ghpvc/?username=mkarem4&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)
 
