@@ -1,16 +1,26 @@
-## Hi there 👋
+# Mohamed Karem | Senior Laravel Backend Engineer & Team Lead
 
-<!--
-**mkarem4/mkarem4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior backend engineer with 9+ years building multi-tenant SaaS platforms, REST APIs, payment systems, and real-time applications with PHP and Laravel. I lead backend teams of up to 10 engineers.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Multi-tenant SaaS architecture (Laravel 8-13)
+- REST APIs, authentication, and role-based access
+- Real-time features: Laravel Reverb, Pusher, Firebase
+- Payments, queues (Horizon, Redis), and MySQL performance
+
+## Stack
+
+PHP 8, Laravel, Livewire, Filament, MySQL, Redis, Docker, Linux, Nginx, CI/CD, PHPUnit
+
+## Selected products I have built or led
+
+- GoWeb (goweb.sa): marketing, CRM, and sales SaaS for Saudi businesses
+- Mufeed (mufeed-edu.com): bilingual school review platform
+- Ways2Ship (ways2ship.com): logistics platform with real-time tracking
+- SmartCare (smartcare.med.sa): clinical call and chat app
+- Vidlx (vidlx.com): vendor and creator marketplace
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-karem93) | mohamd.karem@outlook.com | Mansoura, Egypt
