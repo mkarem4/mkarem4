@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-header-dark.png">
-  <img src="assets/readme-header-light.png" width="100%" alt="Mohamed Karem — Senior Laravel Backend Engineer & Team Lead">
+  <source media="(prefers-color-scheme: dark)" srcset="readme-header-dark.png">
+  <img src="readme-header-light.png" width="100%" alt="Mohamed Karem — Senior Laravel Backend Engineer & Team Lead">
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-karem93) · [Email](mailto:mohamd.karem@outlook.com) · Mansoura, Egypt
