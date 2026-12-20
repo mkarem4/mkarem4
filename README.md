@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Mohamed%20Karem&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Senior%20Laravel%20Backend%20Engineer%20%26%20Team%20Lead&descSize=20&descAlignY=58" width="100%" alt="Mohamed Karem — Senior Laravel Backend Engineer and Team Lead" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=760&lines=Multi-Tenant+SaaS+%7C+REST+APIs+%7C+Payments;Real-Time+Systems+%7C+Queues+%7C+MySQL+Performance;Leading+Backend+Teams+of+up+to+10+Engineers" alt="Multi-tenant SaaS, REST APIs, payments, real-time systems" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-header-dark.png">
+  <img src="assets/readme-header-light.png" width="100%" alt="Mohamed Karem — Senior Laravel Backend Engineer & Team Lead">
+</picture>
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-karem93) · [Email](mailto:mohamd.karem@outlook.com) · Mansoura, Egypt
 
